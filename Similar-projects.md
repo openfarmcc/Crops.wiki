@@ -2,6 +2,7 @@
 * [Practical Plants](http://practicalplants.org) - a wiki of plant use data _CC-BY-NC/CC-0_
 * [AGROVOC Multilingual agricultural thesaurus](http://aims.fao.org/vest-registry/vocabularies/agrovoc-multilingual-agricultural-thesaurus) - Agricultural thesaurus compiled by a UN org _CC-BY_
 * [USDA Plants](http://plants.usda.gov/java/) _Public domain_
+* [Growstuff](http://growstuff.org/crops)
 
 # Closed license 
 * [New Crops DB](http://www.hort.purdue.edu/newcrop/default.html)
