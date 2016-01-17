@@ -7,7 +7,9 @@ Property | Needs
 name | 
 id | For unique identification.
 inherits | The id of another crop to inherit data from.
+germination time | How many days before seeds germinate?
 days to maturity | How many days before harvest begins?
 frost tolerance | How tolerant is the crop to cold weather?
 spacing | How closely can individual plants be grown?
 method of planting | Direct seed? Transplant? Maybe this doesn't belong in a crop database because it is more up to the grower...
+yield per plant | Approx. how much yield can be expected on average?
