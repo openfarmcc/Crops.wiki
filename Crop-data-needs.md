@@ -6,6 +6,6 @@ Property | Needs
 ---------|------
 name | 
 id | For unique identification.
-inherits | 
-days to maturity | 
-frost tolerance | 
+inherits | The id of another crop to inherit data from.
+days to maturity | How many days before harvest begins?
+frost tolerance | How tolerant is the crop to cold weather?
