@@ -7,6 +7,7 @@ Property | Needs
 name | 
 id | For unique identification.
 inherits | The id of another crop to inherit data from.
+seeding depth | How deep do seeds need to be planted?
 germination time | How many days before seeds germinate?
 days to maturity | How many days before harvest begins?
 frost tolerance | How tolerant is the crop to cold weather?
