@@ -1,5 +1,7 @@
 A list of models and related properties that are needed:
 
+This is growing out of conversations in [Define goals [meta]](https://github.com/openfarmcc/Crops/issues/2) and [Starting rough: a versioned JSON dump](https://github.com/openfarmcc/Crops/issues/4).
+
 ## Crop
 
 Property | Needs
